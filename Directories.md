@@ -1,28 +1,38 @@
-## Directories
+### Directories
 
 Each installation consists of four basic directory: apps, cambusa, customize, databases.
 
-### Cambusa
+***
+
+__Cambusa__
 
 _Cambusa_ is the framework: a collection of components, some of the author, other third-party.
 
 
 ***
 
-### Apps
+__Apps__
 
-_Apps_ includes the applications that rely on Cambusa.
-
-***
-
-### Customize
-
-
+_Apps_ includes the applications that rely on Cambusa. Currently only contains the application _Corsaro_.
 
 ***
 
-### Databases
+__Customize__
 
-This directory is the unique one that can be localized otherwise
+_Customize_  is the directory that relates to parameter settings, customizations, options, ...
 
+In particular, it contains the menu associated with the expected roles in the authentication service Ego:<br>
+<code>\customize\corsaro\rudder\...</code>.
+
+***
+
+__Databases__
+
+This directory is the unique one that can be localized otherwise:<br>
+in the file <code>\cambusa\sysconfig.php</code> set the parameter <code>$path_databases</code> for example<br>
+<code>$path_databases="D:/WebData/databases/";</code>
+
+An important subdirectory is <code>_environs</code> that contains the file descriptors of the connections to databases or the positioning of the directory in the file system.
+
+Other important subdirectory is <code>_maestro</code> that contains the structure descriptors of the databases.
 
