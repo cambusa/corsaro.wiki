@@ -1,6 +1,4 @@
-### Directories
-
-Each installation consists of four basic directory: apps, cambusa, customize, databases.
+Each installation consists of four basic directories: apps, cambusa, customize, databases.
 
 ***
 
