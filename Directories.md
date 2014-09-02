@@ -6,6 +6,11 @@ __Cambusa__
 
 _Cambusa_ is the framework: a collection of components, some of the author, other third-party.
 
+The subdirectories _mathjax_ and _mpdf_ have been left empty to make the installation light: get them on
+
+[MathJax](http://docs.mathjax.org/en/latest/installation.html)
+
+[mPdf](http://www.mpdf1.com/mpdf/index.php?page=Download)
 
 ***
 
