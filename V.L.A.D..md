@@ -55,7 +55,7 @@ For example, here is a descriptor for acquiring the _CBI_ format (italian remote
 }  
 </pre>
 
-VLAD apply the root level REGEX to divided the file into blocks (first level). Each block is divided into sub-blocks (blocks of the second level) from the first sub-level of the root level. If the sub-level has in turn sub-levels, the procedure is iterated on each block of the second level, and so on.
+VLAD apply the root level REGEX to divide the file into blocks (first level). Each block is divided into sub-blocks (blocks of the second level) from the first sub-level of the root level. If the sub-level has in turn sub-levels, the procedure is iterated on each block of the second level, and so on.
 
 Once the analysis of the blocks of the first level with the parameters of the first sub-level of the root level, the algorithm passes to reanalyze the blocks of the first level by the second sub-level of the root level. The process ends when the last block of the first level was analyzed by the last sub-level of the root level.
 
