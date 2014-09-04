@@ -63,7 +63,7 @@ Every time a block is analyzed, the data are extracted as specified by the param
 
 In symbols, be
 
-__L[0]__ tht root level  
+__L[0]__ the root level  
 __B[0]__ the whole file  
 __L[0, 0]__, __L[0, 1]__, ... the sub-level of __L[0]__  
 __B[0, 0, 0]__, __B[0, 0, 1]__, ... the sub-blocks of __B[0]__ achieved with __L[0, 0]__  
