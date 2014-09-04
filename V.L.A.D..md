@@ -76,4 +76,26 @@ __B[0, 0, 0, 0]__, __B[0, 0, 0, 1]__, ... the sub-blocks of __B[0, 0, 0]__ achie
 From each __B[..., k]__, _VLAD_ extracts data according to parameter attributes of the level __L[...]__. 
 The way __$BLOOD__ is populated depends on the other parameters of level.
 
+The events <code>prepare</code> and <code>complete</code> are raised, respectively, before and after each level analysis: e.g. <code>details_prepare($data)</code>, <code>details_complete($data)</code>.
+
+<pre>
+    $VLAD->config('cbi.json');
+    $VLAD->config('
+        {
+            "source":"fonte.cbi",
+            "trace":""
+        }
+    ');
+    $VLAD->bleed();
+
+function details_complete(){
+    global $BLOOD;
+    
+    $data=array();
+    $data["DESCRIPTION"]=$BLOOD->data("DESCRIZIONE");
+    ...
+}
+
+</pre>
+
 For more details: [RudyZ](http://www.rudyz.net/apps/corsaro/filibuster.php?env=flb_rudyz&site=rudyz&id=A00000000709D6).
