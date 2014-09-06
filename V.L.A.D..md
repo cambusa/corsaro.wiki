@@ -101,7 +101,7 @@ block</td></tr>
 <tr><td>"sepdec"</td><td>decimal separator for numeric data</td></tr>
 <tr><td>"minus"</td><td>minus sign for numeric data</td></tr>
 <tr><td>"format"</td><td>input format for dates; possible values ​​are: "YMD", "DMY", "MDY", "Y#M#D", "D#M#Y", "M#D#Y"</td></tr>
-<tr><td>"output"</td><td>output format for dates (PHP conventions).</td></tr>
+<tr><td>"output"</td><td>output format for dates (PHP conventions)</td></tr>
 <tr><td>"conflict"</td><td>behavior if a variable is already set in $BLOOD; for example, the value "OLD.' '.NEW" indicates that previous and new string have to be concatenated by a space; the value "OLD.'+'.NEW" means that old number value must be added to the new; "OLD" preserves the old; with "NEW" the old is overwritten</td></tr>
 </table>
 
