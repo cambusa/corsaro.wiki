@@ -130,4 +130,3 @@ function details_complete($data){
 }
 </pre>
 
-For more details: [RudyZ](http://www.rudyz.net/apps/corsaro/filibuster.php?env=flb_rudyz&site=rudyz&id=A00000000709D6).
