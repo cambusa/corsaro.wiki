@@ -14,7 +14,7 @@ Important: once done, go to
 
 Select the site, go to <code>Context</code> and then set the name (Identific.): e.g. <code>rudyz</code>.
 
-## List of settings
+## List of extra-settings
 
 "flb-align":"[!RIGHT]"
 
