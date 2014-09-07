@@ -1,3 +1,6 @@
 [Home](https://github.com/cambusa/corsaro/wiki)
-* [Directory](https://github.com/cambusa/corsaro/wiki/Directories)
+* [Directories](https://github.com/cambusa/corsaro/wiki/Directories)
+  * [Apps]()
   * [Cambusa]()
+  * [Customize]()
+  * [Databases]()
