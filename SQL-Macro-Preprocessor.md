@@ -23,5 +23,8 @@ which means:
 {O:<_expr_>} is replaced with <_expr_> for Oracle, otherwise with blank value.  
 {S:<_expr_>} is replaced with <_expr_> for SQLServer, otherwise with blank value.
 
-It would has been a good idea to use {{D:<_expr_>}} instead...
+__ToDo__  
+1. make preprocessor recursive  
+2. detect {[DALMOS]:} not meta to avoid his replacement
+
 
