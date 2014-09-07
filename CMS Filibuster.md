@@ -68,7 +68,7 @@ Select the site, go to <code>Context</code> and then set the name (Identific.): 
 
 "flb-thick":
 
-"flb-top":"[!TOPAFTER(sezione)]+offsety"
+"flb-top":"[!TOPAFTER(containername)]+offsety"
 
 "flb-width":"[!SHEETLEFT]"
 
