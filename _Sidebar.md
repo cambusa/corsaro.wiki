@@ -1,4 +1,4 @@
-[Home](https://github.com/cambusa/corsaro/wiki)
+* [Home](https://github.com/cambusa/corsaro/wiki)
 * [Directories](https://github.com/cambusa/corsaro/wiki/Directories)
   * Apps
     * [CMS Filibuster](https://github.com/cambusa/corsaro/wiki/CMS-Filibuster)
