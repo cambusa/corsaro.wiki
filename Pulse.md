@@ -1,0 +1,3 @@
+__Pulse__ allows you to schedule the execution of PHP scripts.
+
+You can automate processes, reporting, acquisitions, ...
