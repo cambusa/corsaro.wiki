@@ -12,7 +12,7 @@ For example, formula __[:DATE(DATEREG, 5DAYS)]__ will be replaced by __DATEADD(D
 <tr><td>[:BOOL(bvalue)]</td><td>normalizes true/false value</td></tr>
 </table>
 
-Also apply the "DALMOS" clauses:  
+Also the "DALMOS" clauses subsist:  
 <code>SELECT {AS:TOP 1} * FROM QVOBJECTS WHERE TYPOLOGYID='A00000000001' {LM:LIMIT 1}{O: AND ROWNUM=1}{D:FETCH FIRST 1 ROWS ONLY}</code>
 
 which means:  
