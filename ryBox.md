@@ -1,4 +1,4 @@
-__ryBox__ provides mask controls.
+__ryBox__ provides some mask controls.
 
 <code>$("#date").rydate({left:20, top:80});</code>
 
@@ -20,3 +20,8 @@ $("#list).rylist({left:20, top:80})
 </pre>
 
 <code>$("#check).rycheck({left:20, top:80});</code>
+
+The global __RYBOX__ also provides translation services using the component _ryBabel_:
+
+<code>RYBOX.localize("english", formid);</code>
+
