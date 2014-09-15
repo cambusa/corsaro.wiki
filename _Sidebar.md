@@ -7,7 +7,7 @@
     * _Legend_
   * Cambusa
     * _ryBabel_
-    * _ryBox_
+    * [ryBox](https://github.com/cambusa/corsaro/wiki/ryBox)
     * [ryDraw](https://github.com/cambusa/corsaro/wiki/ryDraw)
     * [ryMonad](https://github.com/cambusa/corsaro/wiki/Monad)
     * [ryPulse](https://github.com/cambusa/corsaro/wiki/Pulse)
