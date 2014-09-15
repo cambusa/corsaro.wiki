@@ -1,4 +1,4 @@
-It is a WYSIWYM Content Management System based on two concepts: conteiners (the children of a site) and contents (separate pages).
+It is a WYSIWYM Content Management System based on two concepts: conteiners (the children of a site) and contents (unstructured pages).
 
 To get started, I suggest to import the template
 
@@ -12,7 +12,7 @@ Important: once done, go to
 
 <code>Filibuster \ Sites</code>
 
-Select the site, go to <code>Context</code> and then set the name (Identific.): e.g. <code>rudyz</code>.
+Select the site, go to <code>Context</code> and then set the name (Identifier): e.g. <code>rudyz</code>.
 
 ## List of extra-settings
 
