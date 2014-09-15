@@ -2,11 +2,22 @@
 * [Directories](https://github.com/cambusa/corsaro/wiki/Directories)
   * Apps
     * [CMS Filibuster](https://github.com/cambusa/corsaro/wiki/CMS-Filibuster)
+    * _Pi Cube_
+    * _Pluto_
+    * _Legend_
   * Cambusa
-    * [Monad](https://github.com/cambusa/corsaro/wiki/Monad)
-    * [Pulse](https://github.com/cambusa/corsaro/wiki/Pulse)
+    * _ryBabel_
+    * _ryBox_
     * [ryDraw](https://github.com/cambusa/corsaro/wiki/ryDraw)
+    * [ryMonad](https://github.com/cambusa/corsaro/wiki/Monad)
+    * [ryPulse](https://github.com/cambusa/corsaro/wiki/Pulse)
+    * _ryQue_
+    * _ryQuiver_
+    * _ryWinz_
     * [SQL Macro Preprocessor](https://github.com/cambusa/corsaro/wiki/SQL-Macro-Preprocessor)
     * [V.L.A.D](https://github.com/cambusa/corsaro/wiki/V.L.A.D.)
   * Customize
+    * _Rudder_
   * Databases
+    * _Environs_
+    * _Maestro_
