@@ -5,7 +5,7 @@
     * [CMS Filibuster](https://github.com/cambusa/corsaro/wiki/CMS-Filibuster)
     * [_Pi Cube_](https://github.com/cambusa/corsaro/wiki/Pi-Cube)
     * [_Legend_](https://github.com/cambusa/corsaro/wiki/Legend)
-    * _Pluto_
+    * [_Pluto_](https://github.com/cambusa/corsaro/wiki/Pluto)
   * Cambusa
     * _ryBabel_
     * [ryBox](https://github.com/cambusa/corsaro/wiki/ryBox)
