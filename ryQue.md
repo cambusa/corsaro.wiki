@@ -7,7 +7,6 @@ It provides both a tough list which can contain hundreds of thousands of records
 and a global __RYQUE__ to query the database on the client side
 
 <pre>
-
 RYQUE.query({
     sql:"SELECT BOWID,CONSISTENCY FROM QVARROWS WHERE SYSID='"+d+"'",
     ready:function(v){
@@ -17,5 +16,4 @@ RYQUE.query({
         }catch(e){}
     } 
 });
-
 </pre>
