@@ -12,7 +12,7 @@
     * [ryDraw](https://github.com/cambusa/corsaro/wiki/ryDraw)
     * [ryMonad](https://github.com/cambusa/corsaro/wiki/Monad)
     * [ryPulse](https://github.com/cambusa/corsaro/wiki/Pulse)
-    * _ryQue_
+    * [ryQue](https://github.com/cambusa/corsaro/wiki/ryQue)
     * _ryQuiver_
     * _ryWinz_
     * [SQL Macro Preprocessor](https://github.com/cambusa/corsaro/wiki/SQL-Macro-Preprocessor)
