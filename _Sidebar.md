@@ -14,7 +14,7 @@
     * [ryPulse](https://github.com/cambusa/corsaro/wiki/Pulse)
     * [ryQue](https://github.com/cambusa/corsaro/wiki/ryQue)
     * [ryQuiver](https://github.com/cambusa/corsaro/wiki/ryQuiver)
-    * _ryWinz_
+    * [ryWinz](https://github.com/cambusa/corsaro/wiki/ryWinz)
     * [SQL Macro Preprocessor](https://github.com/cambusa/corsaro/wiki/SQL-Macro-Preprocessor)
     * [V.L.A.D](https://github.com/cambusa/corsaro/wiki/V.L.A.D.)
   * Customize
