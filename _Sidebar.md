@@ -3,9 +3,9 @@
 * [Directories](https://github.com/cambusa/corsaro/wiki/Directories)
   * Apps
     * [CMS Filibuster](https://github.com/cambusa/corsaro/wiki/CMS-Filibuster)
-    * _Pi Cube_
-    * _Pluto_
+    * [_Pi Cube_](https://github.com/cambusa/corsaro/wiki/Pi-Cube)
     * _Legend_
+    * _Pluto_
   * Cambusa
     * _ryBabel_
     * [ryBox](https://github.com/cambusa/corsaro/wiki/ryBox)
