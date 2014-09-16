@@ -1,7 +1,6 @@
 The __ryBabel__ component provides the multilingual support.
 
 <pre>
-
 $.post("rybabel/rybabel.php", 
     {
         "lang":"english",
@@ -11,7 +10,6 @@ $.post("rybabel/rybabel.php",
         ...
     }
 );
-
 </pre>
 
 This feature is wrapped into __RYBOX__ component.
