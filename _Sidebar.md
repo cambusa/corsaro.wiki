@@ -21,4 +21,4 @@
     * _Rudder_
   * Databases
     * [Environs](https://github.com/cambusa/corsaro/wiki/Environs)
-    * _Maestro_
+    * [Maestro](https://github.com/cambusa/corsaro/wiki/Maestro)
