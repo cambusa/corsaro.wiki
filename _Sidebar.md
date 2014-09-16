@@ -18,7 +18,7 @@
     * [SQL Macro Preprocessor](https://github.com/cambusa/corsaro/wiki/SQL-Macro-Preprocessor)
     * [V.L.A.D](https://github.com/cambusa/corsaro/wiki/V.L.A.D.)
   * Customize
-    * _Rudder_
+    * [Rudder](https://github.com/cambusa/corsaro/wiki/Rudder)
   * Databases
     * [Environs](https://github.com/cambusa/corsaro/wiki/Environs)
     * [Maestro](https://github.com/cambusa/corsaro/wiki/Maestro)
