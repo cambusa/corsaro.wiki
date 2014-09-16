@@ -4,7 +4,7 @@
   * Apps
     * [CMS Filibuster](https://github.com/cambusa/corsaro/wiki/CMS-Filibuster)
     * [_Pi Cube_](https://github.com/cambusa/corsaro/wiki/Pi-Cube)
-    * _Legend_
+    * [_Legend_](https://github.com/cambusa/corsaro/wiki/Legend)
     * _Pluto_
   * Cambusa
     * _ryBabel_
