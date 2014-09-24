@@ -124,7 +124,7 @@ FLB.dropdown({
 
 A page of type "Gallery" creates a collage by attachments of downstream-related pages.
 
-By default it would look as this
+By default it would look like this
 
 ![](http://www.rudyz.net/download/rammstein01.png)
  
@@ -132,7 +132,7 @@ but inserting the following statement as script of the container
 
 <code>FLB.gallery({"outer":1, "frame":"transparent", "spacing":10, "inner":1, "rotateY":20})</code>
 
-it would look as this
+it would look like this
 
 ![](http://www.rudyz.net/download/rammstein02.png)
  
