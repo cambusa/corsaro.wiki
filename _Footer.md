@@ -1,1 +1,1 @@
-[<img src="http://www.rudyz.net/download/rudyz-git.png"/>](http://www.rudyz.net/)
+[<img src="http://www.rudyz.net/download/rudyz-github.png"/>](http://www.rudyz.net/)
