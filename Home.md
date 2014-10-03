@@ -2,7 +2,11 @@
 
 __License GNU GPL v3__
 
-![](https://raw.githubusercontent.com/cambusa/corsaro/6760b50554bd8c5743a5fd4b079650ef5f11244e/screenshot02.png)
+Web application framework (_Cambusa_)  
+Web-based Enterprise Resource Planning (_Corsaro_)  
+Content Management System (_Filibuster_)  
+
+Have you any questions? You can email me at postmaster@rudyz.net
 
 ### Getting started with Corsaro
 
