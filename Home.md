@@ -1,6 +1,6 @@
 ## Cambusa - Corsaro - Filibuster
 
-__License GNU GPL v3__
+__License GNU LGPL v3__
 
 Web application framework (_Cambusa_)  
 Web-based Enterprise Resource Planning (_Corsaro_)  
