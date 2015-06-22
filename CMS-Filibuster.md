@@ -2,7 +2,7 @@ It is a WYSIWYM Content Management System based on two concepts: conteiners (the
 
 To get started, I suggest to import the template
 
-<code>_master/customize/_library/filibuster.qvr</code>
+<code>_master/customize/_library/flb_simple.qvr</code>
 
 using the function under
 
