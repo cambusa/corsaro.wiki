@@ -1,1 +1,0 @@
-[<img src="http://www.rudyz.net/download/rudyz-github.png"  style="margin-bottom:30px"/>](http://www.rudyz.net/)
