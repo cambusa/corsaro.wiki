@@ -1,7 +1,1 @@
-[<img src="http://www.rudyz.net/download/rudyz-github.png"/>](http://www.rudyz.net/)
-<br>
-<br>
-<br>
-<br>
-
-
+[<img src="http://www.rudyz.net/download/rudyz-github.png"  margin-bottom:"10px"/>](http://www.rudyz.net/)
