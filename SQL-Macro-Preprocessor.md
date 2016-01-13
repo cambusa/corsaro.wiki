@@ -10,6 +10,17 @@ For example, formula __[:DATE(DATEREG, 5DAYS)]__ will be replaced by __DATEADD(D
 <tr><td>[:NOW()]</td><td>SQL expression for present moment</td></tr>
 <tr><td>[:UPPER(text)]</td><td>useful for case insensitive searches</td></tr>
 <tr><td>[:BOOL(bvalue)]</td><td>normalizes true/false value</td></tr>
+<tr><td>[:ZEROLEN(field)]</td><td>...</td></tr>
+<tr><td>[:NOTEMPTY(field)]</td><td>...</td></tr>
+<tr><td>[:SETEMPTY(field)]</td><td>...</td></tr>
+<tr><td>[:LENGTH(field)]</td><td>...</td></tr>
+<tr><td>[:SUBSTR(field, begin, length)]</td><td>...</td></tr>
+<tr><td>[:RIGHT(field, numchar)]</td><td>...</td></tr>
+<tr><td>[:DATETOSTR(field)]</td><td>...</td></tr>
+<tr><td>[:TIMETOSTR(field)]</td><td>...</td></tr>
+<tr><td>[:NUMTOSTR(field, dec)]</td><td>...</td></tr>
+<tr><td>[:STRTONUM(text)]</td><td>...</td></tr>
+<tr><td>[:CONCAT(text1, text2, ...)]</td><td>...</td></tr>
 </table>
 
 Also the "DALMOS" clauses subsist:  
@@ -23,9 +34,5 @@ which means:
 {O:<_expr_>} is replaced with <_expr_> for Oracle, otherwise with blank value.  
 {S:<_expr_>} is replaced with <_expr_> for SQLServer, otherwise with blank value.
 
-The preprocessing is NOT recursive!
-
-__ToDo__  
-Detect {[DALMOS]:} not meta to avoid his replacement.
-
+The preprocessing is recursive.
 
