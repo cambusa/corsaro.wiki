@@ -10,9 +10,9 @@ For example, formula __[:DATE(DATEREG, 5DAYS)]__ will be replaced by __DATEADD(D
 <tr><td>[:NOW()]</td><td>SQL expression for present moment</td></tr>
 <tr><td>[:UPPER(text)]</td><td>useful for case insensitive searches</td></tr>
 <tr><td>[:BOOL(bvalue)]</td><td>normalizes true/false value</td></tr>
-<tr><td>[:ZEROLEN(field)]</td><td>Oracle: field='' ===> field IS NULL</td></tr>
-<tr><td>[:NOTEMPTY(field)]</td><td>Oracle: field<>'' ===> NOT field IS NULL</td></tr>
-<tr><td>[:SETEMPTY(field)]</td><td>Oracle: SET field='' ===> SET field=NULL</td></tr>
+<tr><td>[:ZEROLEN(field)]</td><td>Oracle: field=''&nbsp;&nbsp;&nbsp;===>&nbsp;&nbsp;&nbsp;field IS NULL</td></tr>
+<tr><td>[:NOTEMPTY(field)]</td><td>Oracle: field&lt;&gt;''&nbsp;&nbsp;&nbsp;===>&nbsp;&nbsp;&nbsp;NOT field IS NULL</td></tr>
+<tr><td>[:SETEMPTY(field)]</td><td>Oracle: SET field=''&nbsp;&nbsp;&nbsp;===>&nbsp;&nbsp;&nbsp;SET field=NULL</td></tr>
 <tr><td>[:LENGTH(field)]</td><td>String length</td></tr>
 <tr><td>[:SUBSTR(field, begin, length)]</td><td>Substring</td></tr>
 <tr><td>[:RIGHT(field, numchar)]</td><td>Right character of a string</td></tr>
