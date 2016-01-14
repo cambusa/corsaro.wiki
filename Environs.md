@@ -110,13 +110,11 @@ An example of connection to a directory:
 <pre>
 &lt;?php 
 
-$env_maestro="cambusa/rybabel.json";
-$env_monad=true;
-$env_provider="sqlite";
-$env_strconn=$path_databases."rybabel/english.sqlite";
-$env_user="";
-$env_password="";
-$env_lenid=14;
+$env_provider="filesystem";
+$env_strconn=$path_customize."temporary/";
+$env_extensions="txt|pdf|jpg|png|gif";
+$env_maxsize=15*1024*1024;
+$env_baseurl=$url_customize."temporary/";
 
 ?&gt;
 </pre>
