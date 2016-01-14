@@ -10,17 +10,17 @@ For example, formula __[:DATE(DATEREG, 5DAYS)]__ will be replaced by __DATEADD(D
 <tr><td>[:NOW()]</td><td>SQL expression for present moment</td></tr>
 <tr><td>[:UPPER(text)]</td><td>useful for case insensitive searches</td></tr>
 <tr><td>[:BOOL(bvalue)]</td><td>normalizes true/false value</td></tr>
-<tr><td>[:ZEROLEN(field)]</td><td>...</td></tr>
-<tr><td>[:NOTEMPTY(field)]</td><td>...</td></tr>
-<tr><td>[:SETEMPTY(field)]</td><td>...</td></tr>
-<tr><td>[:LENGTH(field)]</td><td>...</td></tr>
-<tr><td>[:SUBSTR(field, begin, length)]</td><td>...</td></tr>
-<tr><td>[:RIGHT(field, numchar)]</td><td>...</td></tr>
-<tr><td>[:DATETOSTR(field)]</td><td>...</td></tr>
-<tr><td>[:TIMETOSTR(field)]</td><td>...</td></tr>
-<tr><td>[:NUMTOSTR(field, dec)]</td><td>...</td></tr>
-<tr><td>[:STRTONUM(text)]</td><td>...</td></tr>
-<tr><td>[:CONCAT(text1, text2, ...)]</td><td>...</td></tr>
+<tr><td>[:ZEROLEN(field)]</td><td>Oracle: field='' ===> field IS NULL</td></tr>
+<tr><td>[:NOTEMPTY(field)]</td><td>Oracle: field<>'' ===> NOT field IS NULL</td></tr>
+<tr><td>[:SETEMPTY(field)]</td><td>Oracle: SET field='' ===> SET field=NULL</td></tr>
+<tr><td>[:LENGTH(field)]</td><td>String length</td></tr>
+<tr><td>[:SUBSTR(field, begin, length)]</td><td>Substring</td></tr>
+<tr><td>[:RIGHT(field, numchar)]</td><td>Right character of a string</td></tr>
+<tr><td>[:DATETOSTR(field)]</td><td>Convert date to string</td></tr>
+<tr><td>[:TIMETOSTR(field)]</td><td>Convert datetime to string</td></tr>
+<tr><td>[:NUMTOSTR(field, dec)]</td><td>Convert number to string</td></tr>
+<tr><td>[:STRTONUM(text)]</td><td>Convert numeric string to number</td></tr>
+<tr><td>[:CONCAT(text1, text2, ...)]</td><td>Sum of strings</td></tr>
 </table>
 
 Also the "DALMOS" clauses subsist:  
