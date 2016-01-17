@@ -126,7 +126,7 @@ A page of type "Gallery" creates a collage by attachments of downstream-related 
 
 By default it would look like this
 
-![](http://www.rudyz.net/download/rammstein01.png)
+![](https://github.com/cambusa/corsaro/blob/master/rammstein01.png)
  
 but inserting the following statement as script of the container
 
@@ -134,5 +134,5 @@ but inserting the following statement as script of the container
 
 it would look like this
 
-![](http://www.rudyz.net/download/rammstein02.png)
+![](https://github.com/cambusa/corsaro/blob/master/rammstein02.png)
  
