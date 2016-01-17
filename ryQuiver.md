@@ -6,4 +6,4 @@ __ryQuiver__ is an implementation of the "Arrow-Oriented Modeling".
    * _"Arrow"_ is a transfer between two objects of a genre because of a motive.<br>
    * _"Quiver"_ is a collection of arrows which describe a fully context. 
 
-![](http://www.rudyz.net/download/quiver.png)
+![](https://github.com/cambusa/corsaro/blob/master/quiver.png)
